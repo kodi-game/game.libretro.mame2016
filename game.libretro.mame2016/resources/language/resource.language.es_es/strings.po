@@ -43,11 +43,11 @@ msgstr "Nomenclatura de los guardados rápidos"
 
 msgctxt "#30004"
 msgid "Auto save/load states"
-msgstr "Guardar/Cargar estados automáticamente"
+msgstr "Guardar/cargar estados automáticamente"
 
 msgctxt "#30005"
 msgid "Enable in-game mouse"
-msgstr "Activar Ratón en el Juego"
+msgstr "Activar ratón en el juego"
 
 msgctxt "#30006"
 msgid "Enable throttle"
@@ -71,11 +71,11 @@ msgstr "Activar softlists"
 
 msgctxt "#30011"
 msgid "Softlist automatic media type"
-msgstr "Tipo de medio automático de softlist"
+msgstr "Tipo de contenido automático de softlist"
 
 msgctxt "#30012"
 msgid "Media type"
-msgstr "Tipo de medio"
+msgstr "Tipo de contenido"
 
 msgctxt "#30013"
 msgid "Boot to BIOS"
